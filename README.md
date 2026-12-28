@@ -1,4 +1,4 @@
-![Vedant Awachar — Full-stack development and backend engineering](assets/header.svg)
+![Vedant Awachar — Software Engineering & Full-Stack Development](assets/header.svg)
 
 <p align="center">
   <a href="https://vedantawachar.vercel.app/"><b>Portfolio ↗</b></a> &nbsp; · &nbsp;
