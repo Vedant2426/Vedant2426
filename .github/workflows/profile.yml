@@ -10,12 +10,35 @@ permissions:
   contents: write
 concurrency: refresh-profile
 jobs:
+  snake:
+    if: github.event.repository.private == false && github.repository == 'Vedant2426/Vedant2426'
+    permissions:
+      contents: read
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
+        with:
+          github_user_name: Vedant2426
+          outputs: |
+            dist/snake.svg?color_snake=#52f5ff&color_dots=#152c46,#1d507d,#267fb5,#32b6d2,#b7f5ff
+      - uses: actions/upload-artifact@v4
+        with:
+          name: snake
+          path: dist/snake.svg
+          if-no-files-found: error
+          retention-days: 1
   refresh:
+    needs: snake
     if: github.event.repository.private == false && github.repository == 'Vedant2426/Vedant2426'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: snake
+          path: assets
       - run: python3 scripts/profile.py
         env:
           GH_TOKEN: ${{ github.token }}
