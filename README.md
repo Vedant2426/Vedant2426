@@ -26,5 +26,10 @@ I'm practicing data structures and algorithms in C++. Away from the keyboard, I 
 ## GitHub activity
 
 <!-- activity:start -->
-[Public repositories](https://github.com/Vedant2426?tab=repositories) · [Contribution history](https://github.com/Vedant2426#year-list-container)
+<p>
+  <img width="49%" src="assets/stats.svg" alt="Public repositories, excluding forks and this profile" />
+  <img width="49%" src="assets/languages.svg" alt="Top languages by bytes in those repositories" />
+</p>
+
+![Snake traversing my GitHub contribution calendar](assets/snake.svg)
 <!-- activity:end -->
