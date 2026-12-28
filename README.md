@@ -5,11 +5,11 @@
   <a href="https://www.linkedin.com/in/vedant-awachar-b708b632a/"><b>LinkedIn ↗</b></a>
 </p>
 
-### Hey, I'm Vedant 👋
+### Hii, I'm Vedant 
 
 I study Computer Science at **VPKBIET, Baramati** (2028) and build the website at **ZSphere Enterprises** as a Full Stack Developer Intern. I'm looking for **software engineering internships**.
 
-I like the edge cases. What happens to a reminder when your phone restarts? What if two people assign transport to the same order at once? Those questions shaped two of the projects below.
+I enjoy the messy parts of engineering
 
 ## 🛠️ What I've built
 
