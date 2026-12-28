@@ -31,15 +31,13 @@ def render(repos):
         raise ValueError('Missing activity data')
     a = '<text x="24" y="34" fill="#54e0f9">Public projects</text>'
     b = '<text x="24" y="34" fill="#54e0f9">Top languages by code size</text>'
-    for i, (label, n) in enumerate([('Original repositories', len(repos)),
-            ('Stars received', sum(r['stargazers_count'] for r in repos)),
-            ('Forks received', sum(r['forks_count'] for r in repos)),
-            ('Languages detected', len(langs))]):
-        y = 72 + 31*i
-        a += f'<text x="24" y="{y}">{label}</text><text x="374" y="{y}" text-anchor="end">{n}</text>'
+    colors = ['#51e5fa', '#a39aff', '#67e2c1', '#ffb573']
+    for i, (label, n) in enumerate([('Repositories', len(repos)), ('Languages', len(langs))]):
+        x = 100 + i*200
+        a += f'<text x="{x}" y="115" text-anchor="middle" font-size="58" font-weight="700" fill="{colors[i]}">{n}</text><text x="{x}" y="150" text-anchor="middle">{label}</text>'
     for i, (lang, n) in enumerate(langs.most_common(4)):
         y = 72 + 31*i
-        b += f'<text x="24" y="{y}">{escape(lang)}</text><rect x="155" y="{y-10}" width="145" height="9" rx="4" fill="#173955"/><rect x="155" y="{y-10}" width="{145*n/total:.2f}" height="9" rx="4" fill="#51d9fc"/><text x="380" y="{y}" text-anchor="end">{100*n/total:.1f}%</text>'
+        b += f'<text x="24" y="{y}">{escape(lang)}</text><rect x="155" y="{y-10}" width="145" height="9" rx="4" fill="#173955"/><rect x="155" y="{y-10}" width="{145*n/total:.2f}" height="9" rx="4" fill="{colors[i]}"/><text x="380" y="{y}" text-anchor="end">{100*n/total:.1f}%</text>'
     svg('stats',400,195,a)
     svg('languages',400,195,b)
 
@@ -56,15 +54,3 @@ if __name__ == '__main__':
         if len(batch) < 100:
             break
     render(projects)
-    file = Path('README.md')
-    old = file.read_text()
-    left, right = '<!-- activity:start -->', '<!-- activity:end -->'
-    assert old.count(left) == old.count(right) == 1
-    file.write_text(old.split(left)[0]+left+'''
-<p>
-  <img width="49%" src="assets/stats.svg" alt="Public repositories, excluding forks and this profile" />
-  <img width="49%" src="assets/languages.svg" alt="Top languages by bytes in those repositories" />
-</p>
-
-![Snake traversing my GitHub contribution calendar](assets/snake.svg)
-'''+right+old.split(right)[1])
