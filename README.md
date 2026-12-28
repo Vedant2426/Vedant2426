@@ -68,4 +68,4 @@ I worked on the ML team for a screening prototype that highlights retinal region
   <img width="49%" src="assets/languages.svg" alt="Top languages by code size in those repositories" />
 </p>
 
-![Currently practicing algorithms in C++ and trying to spot tactics a move earlier on the chessboard.](assets/chess.svg)
+♟️ Currently practicing algorithms in C++ and trying to spot tactics a move earlier on the chessboard.
