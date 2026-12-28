@@ -3,7 +3,8 @@
 <p align="center">
   <a href="https://vedantawachar.vercel.app/"><b>Portfolio ↗</b></a> &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/vedant-awachar-b708b632a/"><b>LinkedIn ↗</b></a> &nbsp; · &nbsp;
-  <a href="mailto:vedantawachar22@gmail.com"><b>Email me ↗</b></a>
+  <a href="mailto:vedantawachar22@gmail.com">vedantawachar22@gmail.com</a> &nbsp; · &nbsp;
+  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=vedantawachar22%40gmail.com"><b>Open in Gmail ↗</b></a>
 </p>
 
 ### Hey, I'm Vedant 👋
