@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="136" viewBox="0 0 960 136">
+<title>Currently practicing algorithms in C++ and trying to spot tactics a move earlier on the chessboard.</title>
+<defs>
+<linearGradient id="night"><stop stop-color="#103353"/><stop offset=".22" stop-color="#091a31"/><stop offset=".72" stop-color="#091a31"/><stop offset="1" stop-color="#272250"/></linearGradient>
+<linearGradient id="ice" x2=".35" y2="1"><stop stop-color="#cbffff"/><stop offset="1" stop-color="#36d7f5"/></linearGradient>
+<linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset="1" stop-color="white"/></linearGradient>
+<pattern id="board" width="60" height="60" patternUnits="userSpaceOnUse" patternTransform="rotate(-14 900 68)"><path d="M0 0h30v30H0zM30 30h30v30H30z" fill="#9990ff" opacity=".18"/></pattern>
+<mask id="end"><rect x="680" width="280" height="136" fill="url(#fade)"/></mask>
+<clipPath id="card"><rect width="960" height="136" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#card)">
+<rect width="960" height="136" fill="url(#night)"/>
+<rect width="960" height="136" fill="url(#board)" mask="url(#end)"/>
+<g transform="translate(29 22)" fill="url(#ice)">
+<path d="M18 73Q18 58 38 44L40 36L18 48Q13 51 10 46L5 38L24 16L24 4L35 12Q71 14 71 73Z"/>
+<path d="M14 78H74L79 87H9Z"/>
+<path d="M42 18Q65 27 64 67" stroke="#103353" stroke-width="3" fill="none" stroke-linecap="round"/>
+<circle cx="29" cy="25" r="2.7" fill="#091a31"/>
+</g>
+<path d="M133 32V104" stroke="#355777"/>
+<g font-family="Arial, sans-serif" font-size="25" fill="#e3edff">
+<text x="165" y="58">Currently practicing <tspan font-weight="bold" fill="#5eeaff">algorithms in C++</tspan> and trying to</text>
+<text x="165" y="94">spot tactics <tspan font-weight="bold" fill="#b4aaff">a move earlier</tspan> on the chessboard.</text>
+</g>
+<path d="M867 45l4 15 15 4-15 4-4 15-4-15-15-4 15-4z" fill="#83f5ff"><animate attributeName="opacity" values=".45;1;.45" dur="4s" repeatCount="indefinite"/></path>
+</g></svg>
