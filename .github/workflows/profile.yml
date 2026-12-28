@@ -5,7 +5,7 @@ on:
     - cron: '17 3 * * *'
   push:
     branches: [main]
-    paths: ['README.md', 'scripts/profile.py', '.github/workflows/profile.yml']
+    paths: ['README.md', 'scripts/profile.py', 'scripts/grow.py', '.github/workflows/profile.yml']
 permissions:
   contents: write
 concurrency: refresh-profile
@@ -39,6 +39,7 @@ jobs:
         with:
           name: snake
           path: assets
+      - run: python3 scripts/grow.py
       - run: python3 scripts/profile.py
         env:
           GH_TOKEN: ${{ github.token }}
